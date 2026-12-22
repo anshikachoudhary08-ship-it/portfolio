@@ -1,0 +1,15 @@
+STUDENTHUB – ONE CONNECTED WEBSITE
+
+1. Extract this ZIP.
+2. Open the extracted StudentHub_One_Connected_Website folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Run: npm install
+5. Run: npm run dev
+6. Open the localhost URL printed by Vite (usually http://localhost:5173).
+
+Use the same navbar to visit Home, Features, Assignment Tracker and Contact.
+Question 1: Home, Contact and the shared responsive UI structure.
+Question 2: Animated hero, hover cards, transforms, transitions, keyframes and reduced-motion CSS.
+Question 3: React + TypeScript assignment tracker with typed Assignment interface, typed form event, filters, add, complete and delete.
+
+Figma note: Figma is a separate design/prototype deliverable. Use the provided assignment's Figma Guide / create the matching frames in Figma; the live website itself is one connected React app.

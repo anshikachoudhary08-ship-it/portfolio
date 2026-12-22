@@ -1,0 +1,1 @@
+export interface Assignment{id:number;title:string;subject:string;dueDate:string;completed:boolean} export interface CardProps{item:Assignment;toggle:(id:number)=>void;remove:(id:number)=>void}
